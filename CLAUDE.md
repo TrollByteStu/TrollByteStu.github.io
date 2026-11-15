@@ -64,7 +64,7 @@ Only these students have said yes to their name in the weekly updates. Add a nam
 
 | Name | Permission given | Credited for (so far) |
 |---|---|---|
-| Mikkel | 2026 Oct 22 | The health component (`BPC_Health`) |
+| Mikkel | 2026 Oct 22 | The health component (`BPC_Health`); loot spawners and tank stats; the ping marker (Discord: wavebleak) |
 | Emil | 2026 Oct 22 | The turrets in C++ |
 | Bastian | 2026 Oct 22 | The exploding cannonball |
 | Sebastian | 2026 Nov 1 | The antenna model (three levels) |
@@ -72,7 +72,7 @@ Only these students have said yes to their name in the weekly updates. Add a nam
 | Bjørn | 2026 Nov 1 | Bug hunting |
 | Mathias | 2026 Nov 4 | Mechanical parts and scrap metal models, with Tobias (posted on Discord by a teacher) |
 
-Not asked yet (keep anonymous until Erik says otherwise): the student who modelled the turret.
+Not asked yet (keep anonymous until Erik says otherwise): the student who modelled the turret; Discord adri1670 (a new student on the 3D team?), who made the chandelier part and the industrial wall lamp and found the floating cacti (2026 Nov 9). Counted as a new student in the 2026 Nov 9 week; Erik checks.
 
 The audio team (several students) asked not to be named: write "the audio team", never names, and don't guess how many students made a sound.
 
@@ -102,6 +102,7 @@ Edit, commit, `git push` to `origin/main`. GitHub Pages rebuilds and the site is
 - 2026-10-22: week of 2026 Oct 19 added (damage, cannonballs, turrets); first named students, see "Students who may be named".
 - 2026-10-25: week of 2026 Oct 19 finished (tracks, engine, control panels, combined armour, houses, design sharing); new idea page `repairs.html`; tracks and workshop ideas moved to "Being built"; Repair counted as in progress on the status page.
 - 2026-11-01: week of 2026 Oct 26 (turrets on the tank, enemy tank, money, shops, quests, online play and menus); first "week in numbers" table (students and everything: bugs crushed, features, changes, assets, students); new idea pages `quests.html` and `money.html`; Repairs moved to "Being built"; status 65 %. Sebastian, Tobias and Bjørn may now be named.
+- 2026-11-15: week of 2026 Nov 9 (the commandant feels his tank, knows his crew and drives along the roads; crew roles and worn gear; ladders and ropes; health; flying scrap; students' pings, lamps and sounds); votes closed: tone 6 of 10, a mixed map (decisions, plan "How it feels" and "What changed"); status notes and "Next up" updated, still 74 %.
 - 2026-10-18: typo pass on the lesson texts, duplicate light-theme block removed from `style.css`, README and this file brought up to date.
 
 ## To do / next
