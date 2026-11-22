@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guards, guns and a parade (2026 Nov 16 – 2026 Nov 22) — TrollByte</title>
+  <meta name="description" content="People who live, fight, die and salute: guards that stand watch, patrol and march past their officers, civilians who run from danger, a spawner that fills towns and barracks. Three new cannons from students and teachers, a melee weapon, text chat, respawning, a speedometer and credits from students, and a pile of multiplayer bugs crushed after the students' first big test.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👾</text></svg>">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=2026-10-18">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="../../index.html"><span class="logo">👾</span>Troll<b>Byte</b></a>
+      <span class="spacer"></span>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../index.html">Home</a>
+        <a href="../../lessons.html">Lessons</a>
+        <a href="../../pitchdeck.html">Pitchdeck</a>
+        <a href="../../project.html" aria-current="page">Cranky Engines</a>
+        <a href="../../about.html">About</a>
+      </nav>
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle light/dark theme" title="Toggle theme">◐</button>
+    </div>
+  </header>
+    <main>
+    <section class="wrap section" style="padding-top:36px">
+      <nav class="subnav" aria-label="Cranky Engines"><a href="../../project.html">Overview</a><a href="../../project/plan.html">The Plan</a><a href="../../project/status.html">Where we are</a><a href="../../project/log.html" aria-current="page">Work log</a><a href="../../project/ideas.html">Idea journal</a><a href="../../project/decisions.html">Decisions</a></nav>
+      <div class="article" style="max-width:820px">
+        <div class="crumbs"><a href="../../project.html">Cranky Engines</a> · <a href="../log.html">Work log</a></div>
+        <h1>Guards, guns and a parade</h1>
+        <div class="byline"><span>2026 Nov 16 – 2026 Nov 22</span></div>
+        <div class="article-body">
+          <p class="lede">People who live, fight, die and salute: guards that stand watch, patrol and march past their officers, civilians who run from danger, a spawner that fills towns and barracks. Three new cannons from students and teachers, a melee weapon, text chat, respawning, a speedometer and credits from students, and a pile of multiplayer bugs crushed after the students' first big test.</p>
+          <h2>The week in numbers</h2>
+<p><em>Students</em> is what students made or found; <em>everything</em> is all the work in the project, by students and teachers (and our AI tools). <em>Progress</em> is everything added up since we started counting (the week of 2026 Oct 26), with the students' share in brackets.</p>
+<div style="overflow-x:auto"><table class="features"><thead><tr><th></th><th>Students</th><th>Everything</th><th>Progress</th></tr></thead><tbody>
+<tr><td>Bugs crushed</td><td>21 (found by Bastian, Bjørn, Mikkel, Emil and a student testing the Monday build)</td><td>32</td><td>88 (34)</td></tr>
+<tr><td>New features</td><td>10</td><td>37</td><td>120 (18)</td></tr>
+<tr><td>Changes</td><td>5</td><td>11</td><td>43 (7)</td></tr>
+<tr><td>New assets</td><td>2 turret models and a speedometer (dial and needle)</td><td>30, plus a desert soundscape</td><td>112 (26)</td></tr>
+<tr><td>Students who helped this week</td><td colspan="2">6</td><td></td></tr>
+<tr><td>Students who have helped, in total</td><td colspan="2">10, plus the audio team</td><td>from 6 in the week of Oct 26</td></tr>
+</tbody></table></div>
+<p style="margin-top:12px">Students this week: Mikkel, Emil, Bastian, Bjørn, Adrian and Mathias.</p>
+<div style="position:relative;height:280px;margin:18px 0 6px"><canvas id="week-chart" data-until="2026 Nov 16" aria-label="Bar chart: bugs crushed, new features, changes and new assets per week since 2026 Oct 26, with the number of students who helped each week"></canvas></div>
+<p class="muted" style="font-size:.9em">Every week we have counted so far. Bars: everything; the dashed line: how many students helped. Hover a bar to see the students' part.</p>
+          <h2>What we made</h2>
+<h3>People who live in the world</h3>
+<ul>
+<li><strong>People can die:</strong> at 0 health a person falls over like a rag doll, the name and health bar go, and what they carry (items and money) flies out as loot. What they wear and hold stays on the body for now: we are asking the students (see Votes). The body is cleared after a minute.</li>
+<li><strong>One spawner for everyone:</strong> place an NPC Spawner and choose who: a named person, or a class (civilian, guard, tank crew, officer…), a side, a culture and how many. It can fill a town at once or be a barracks that sends out a new soldier every 15 seconds; it waits until players are near, and never spawns someone in front of you. In the editor it shows grey ghosts of who will stand there.</li>
+<li><strong>Sides that remember:</strong> the factions start from a table, and killing people changes how their side (and its friends and enemies) feels about you. The players are a side of their own now.</li>
+<li><strong>Cultures:</strong> a culture gives people their names (with middle names and titles, “Herr Bartholomew Coggin”), men and women, beliefs they start with, and slang. The first is Steampunk.</li>
+<li><strong>What they do:</strong> each class has its own behaviour (State Trees): guards stand at their post or patrol and turn to face anyone hostile, civilians wander and run away from danger, tank crews stay near their spot. Guards can follow a route you draw on the spawner, walking, running or marching.</li>
+<li><strong>The parade:</strong> marching guards high-step with stiff arms, chin up, and salute any officer of their side they pass, holding the salute until he is behind them, weapon put away. The march is our own animation; the salute came from Mixamo and was adjusted to our character. A new Officer class (top hat) strolls about inspecting the troops.</li>
+<li><strong>Donnie Doofus:</strong> Newbie Town's self-appointed guard, “as clever as a pickle”. He loves the town and thinks the town loves him.</li>
+</ul>
+<h3>Weapons</h3>
+<ul>
+<li><strong>Named cannons:</strong> weapons now have a maker, a model and a mod, for the world-building. Three new turrets: the <em>Gallowmere Thunderkettle Twin</em> (130 mm, two barrels firing in turn, model by Mathias), the <em>Hammerstead Rustjaw Mk II</em> (170 mm, three barrels, model by Adrian) and the <em>Ashgrave &amp; Kettle Bellower Hi-Press</em> (350 mm shrapnel, 30 seconds to reload, made by the teachers). Barrels kick back when they fire, and right mouse fires all barrels at once (Mathias' idea).</li>
+<li><strong>The Doorknocker:</strong> our first melee weapon, a steam pile-driver gauntlet with a 1.2 m spike. Punch, pump, punch.</li>
+<li><strong>Sentry gear:</strong> a shako, three moustaches (Walrus, Handlebar, Imperial) and a parade shield, worn in new Beard and Shield slots, and a Boarder crew role that wears them. The more we lean into a 200-year-old, “moustache = authority” army, the better it fits the game.</li>
+</ul>
+<h3>Inside the tank</h3>
+<ul>
+<li><strong>A smelter and a fabricator:</strong> two workbenches you can build into the tank, each with a janky steampunk arm that works in a loop: the smelter fills its kiln with scrap and pulls out glowing ingots, the fabricator prints parts and flings them off the table. Every movement sends an event, so the audio team can give each one a sound. They only look the part for now; crafting with them comes later.</li>
+<li><strong>Getting out of a moving tank</strong> is safe now: E brakes the tank and you step out when it has stopped. Spamming E at the console used to launch the tank to seven times its top speed.</li>
+<li><strong>The tracks bite:</strong> run into a track and it hurts, 1 health a second when parked and 15 when it moves. The students chose this over an invisible wall.</li>
+</ul>
+<h3>The world</h3>
+<ul>
+<li><strong>The desert sounds alive:</strong> the first soundscape, with wind, coyotes, rattlesnakes and cicadas coming from where they are.</li>
+<li><strong>Plants that know their place:</strong> cacti and Joshua trees grow upright, stay off steep slopes, and keep out of towns and off the roads, each road by its own width. Making big maps just got much easier.</li>
+<li><strong>Roads:</strong> one Road Width now widens both the ground and the line of telegraph poles. Levelup Road is 20 m wide, room for our biggest test tank.</li>
+<li><strong>Shop signs and a barber pole:</strong> iron signs with brass cogs, flat on a wall or hanging from a bracket, with text you type in per sign, and a barber pole whose stripes turn.</li>
+<li><strong>Buildings with a health setting:</strong> the same house can be a shack that falls in two shots or a fortress, and quest places can be made unbreakable.</li>
+</ul>
+<h3>Quests and tools</h3>
+<ul>
+<li><strong>Quests that listen:</strong> a quest step can now be “do something”: pick up, equip, fire a turret, die, respawn, destroy. The game reports what players do, so a tutorial quest no longer needs its own trigger in the level. More hooks are up as code commissions.</li>
+<li><strong>Performance Patrol:</strong> guides for finding what slows the game down (the processor, the graphics card, video memory), for a new kind of code commission that comes back again and again.</li>
+<li><strong>A tidy-up:</strong> simpler models (LODs) for desert plants and heavy tank parts, old test levels and armour experiments removed, and the tank and building system moved out of the test folder into the project proper.</li>
+</ul>
+<h3>Made by students</h3>
+<ul>
+<li><strong>Text chat (Mikkel, with Claude):</strong> press Enter, type, and everyone sees it. The commandant reads the chat too, if you are within his antenna range.</li>
+<li><strong>Death and respawn (Mikkel, with Claude):</strong> a death screen, a rag doll, and you are back at your tank after 5 seconds.</li>
+<li><strong>A speedometer (Emil, with Claude):</strong> a brass dial for the driver, drawn by Emil.</li>
+<li><strong>Credits (Emil, with Claude):</strong> a scrolling credits screen in brass, read from a text file anyone can update, with every coder, modeller and team who asked to be named.</li>
+<li><strong>Multiplayer and menus (Emil, with Claude):</strong> network info on F3, a crew list on Tab, a proper goodbye when the host leaves, the crew role panel on the server page, and the test levels listed in the packaged build, so the audio team can play their sound test level without the editor.</li>
+<li><strong>Sound settings (Emil, with Claude):</strong> sounds sorted into music, effects, ambience, voices and interface, each with a volume slider.</li>
+<li><strong>Two cannons:</strong> the Thunderkettle by Mathias and the Rustjaw by Adrian, both on the tank now.</li>
+<li><strong>Bug hunting:</strong> Bastian and Bjørn tested the Monday build hard, in multiplayer too, and found 11 of the bugs below.</li>
+</ul>
+          <h2>Bugs crushed</h2>
+<ul>
+<li>Joined players could not see the turrets (and stood on nothing where one was). Found by Bastian.</li>
+<li>Doors did not move with the tank for joined players. Found by Bastian.</li>
+<li>Stairs looked closed for joined players, but you could walk through: a ghost of an old tank template. Found by Bastian.</li>
+<li>Joined players could not leave the game or use Unstuck. Found by Bastian (fixed, to be confirmed with him).</li>
+<li>Scrap that landed on the tank stayed in the air and stopped the tank. Found by Bastian.</li>
+<li>Hyperspeed by spamming E at the console. Found by Bjørn.</li>
+<li>A lighting warning in very dark places. Found by Bjørn.</li>
+<li>Errors after removing a piece with a door or turret on it. Found by Bjørn.</li>
+<li>Sunk into a wall with no way out: now you are pushed out by yourself after a second. Found by Bjørn.</li>
+<li>Unstuck did nothing under the map. Found by Bjørn (fixed, to be confirmed).</li>
+<li>Every build preview turned brass after you picked the chandelier. Found by Bjørn.</li>
+<li>You could walk right into the tracks: now they hurt. Found by Bjørn.</li>
+<li>The chat opened on top of the pause menu; long messages ran off the screen; Enter did not put the cursor in the box; mirrored signs in the respawn test level. Found by Mikkel.</li>
+<li>Leave in the pause menu, switching items in the main menu, the empty test-level list and a player-controller error. Found by Emil.</li>
+<li>Most build pieces were missing in the packaged build. Found by a student testing the Monday build.</li>
+<li>Only the host saw the engine's gears and heard it; only the host saw the commandant shake when shot; the smelter and fabricator were invisible to joined players.</li>
+<li>The tank rocked while driving, worst when you stood at the side of the deck.</li>
+<li>The commandant went silent (his voice service was down; another voice works).</li>
+<li>The desert animals were heard everywhere at once; Road Width never widened the road; a twin cannon with inside-out barrels and a grey barrel; error spam in build mode; guards running when they should walk.</li>
+<li><strong>Still open:</strong> Bjørn's “Box” report (we need a few words on what happened); a student's homing missile can't find its model (a one-line fix we will show him); loot lying on a piece that is shot off hangs in the air; getting thrown under the map in the first place; a launch when you crouch under a tank; build mode needs a way to hover.</li>
+</ul>
+          <h2>What we found</h2>
+<ul>
+<li><strong>The first big multiplayer test pays off.</strong> Most of this week's student bugs only happen for joined players. A switch that was off (Replicates on the turrets) hid every turret from everyone but the host. New rule: every build piece that is its own actor must replicate, and replicate its movement.</li>
+<li><strong>What the game finds by searching must be packed by hand.</strong> The build menu lists every piece in a folder; nothing points at most of them, so the packaged build left them out. Same lesson as the missing buildings two weeks ago.</li>
+<li><strong>Physics and characters don't mix.</strong> To the physics, a character is a wall that cannot move: stepping off a moving tank launched it. The fix was not a cleverer exit, but stopping the tank first.</li>
+<li><strong>Look for the push you didn't mean.</strong> The rocking tank was the player's own “push things” code pushing the tank he stood on, every frame.</li>
+</ul>
+          <h2>Decisions</h2>
+<ul>
+<li>The tracks hurt instead of an invisible wall (the Monday team and most of the Tuesday team chose it).</li>
+<li>Weapons are named maker, calibre, model, mod: “Brassworth &amp; Sons 75mm RivetDriver L4”.</li>
+<li>Getting out of a moving tank brakes it first.</li>
+<li>Game mechanics report what players do, and quests listen; no one-off tutorial triggers.</li>
+<li>We (teachers, with Claude) build the State Trees for people; students make content for them.</li>
+<li>For now, dead people drop what they carry, not what they wear or hold (waiting for the vote).</li>
+<li>The army is a parody of a 200-year-old, pompous one: big hats, bigger moustaches.</li>
+</ul>
+          <h2>Votes</h2>
+<ul>
+<li>Opened today, two weeks: <strong>equipment on dead people</strong>: should everything they wear drop (lots of loot to sort, like Skyrim), only what is worth something, or a chance by quality?</li>
+<li>Opened today: <strong>can a tank get stuck on its belly?</strong> In the comparison level the simulated tank got stuck on a rock. Bug or feature? If it stays, getting loose needs winches, jacks and a crew climbing out to dig.</li>
+</ul>
+          <h2>For students</h2>
+<ul>
+<li>Storytelling: the first 11 commissions are up: the Canon, the first drive, where your tank came from (a competition), the Commandant, Newbie Town, the urgent message (a competition), what waits at Ambush 1, Highlevel Hill and its Colonel, shop names, rumours and the Loot Goblin Mines.</li>
+<li>Code: five quest hooks, tutorial hint zones, a town crier, the commandant's driving lines, a “Stopping…” message, and the first Optimization task (remove the sample's logo, 30 minutes).</li>
+<li>3D: ammo for 75, 130, 170 and 350 mm, a generic ingot, a mounted spotlight and a bullhorn.</li>
+<li>Audio: a horn, and the sound of being caught in the tracks (warning: graphic).</li>
+<li>Testing: try Monday's build, march a guard past an officer, and tell us what breaks.</li>
+</ul>
+          <h2>New ideas</h2>
+<ul>
+<li><a href="../ideas/people.html">People of the world</a> (new): who lives in it, what they do, and how they fight back. · <a href="../ideas/turrets.html">Turrets</a> (named cannons, and a crosshair of its own for every gun) · <a href="../ideas/quests.html">Quests</a> (quests that listen)</li>
+</ul>
+          <h2>Pictures</h2><div class="shots">
+<figure><a href="../../assets/project/2026-11-16/parade-guards.webp"><img loading="lazy" src="../../assets/project/2026-11-16/parade-guards.webp" alt="A marching guard salutes an officer, who walked over the shrink spot. Tiny officer, full salute."></a><figcaption>A marching guard salutes an officer, who walked over the shrink spot. Tiny officer, full salute.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-16/ready-for-war.webp"><img loading="lazy" src="../../assets/project/2026-11-16/ready-for-war.webp" alt="Ready for war: shako, moustache, parade shield and the Doorknocker."></a><figcaption>Ready for war: shako, moustache, parade shield and the Doorknocker.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-16/npc-death.webp"><img loading="lazy" src="../../assets/project/2026-11-16/npc-death.webp" alt="People can die now, and drop what they carry."></a><figcaption>People can die now, and drop what they carry.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-16/doorknocker.webp"><img loading="lazy" src="../../assets/project/2026-11-16/doorknocker.webp" alt="The Doorknocker, our first melee weapon."></a><figcaption>The Doorknocker, our first melee weapon.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-16/rustjaw.webp"><img loading="lazy" src="../../assets/project/2026-11-16/rustjaw.webp" alt="Adrian's Hammerstead Rustjaw Mk II, three barrels, on the tank."></a><figcaption>Adrian's Hammerstead Rustjaw Mk II, three barrels, on the tank.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-16/bellower.webp"><img loading="lazy" src="../../assets/project/2026-11-16/bellower.webp" alt="The Ashgrave &amp; Kettle Bellower Hi-Press, 350 mm."></a><figcaption>The Ashgrave &amp; Kettle Bellower Hi-Press, 350 mm.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-16/fabricator.webp"><img loading="lazy" src="../../assets/project/2026-11-16/fabricator.webp" alt="The fabricator workbench, printing parts with its janky arm."></a><figcaption>The fabricator workbench, printing parts with its janky arm.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-16/shop-signs.webp"><img loading="lazy" src="../../assets/project/2026-11-16/shop-signs.webp" alt="Shop signs and a barber pole for the towns."></a><figcaption>Shop signs and a barber pole for the towns.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-16/desert-plants.webp"><img loading="lazy" src="../../assets/project/2026-11-16/desert-plants.webp" alt="Plants that stay off the road, out of town and off steep slopes."></a><figcaption>Plants that stay off the road, out of town and off steep slopes.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-16/speedometer.webp"><img loading="lazy" src="../../assets/project/2026-11-16/speedometer.webp" alt="Emil's speedometer for the driver."></a><figcaption>Emil's speedometer for the driver.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-16/credits.webp"><img loading="lazy" src="../../assets/project/2026-11-16/credits.webp" alt="Emil's credits screen."></a><figcaption>Emil's credits screen.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-16/crew-list.webp"><img loading="lazy" src="../../assets/project/2026-11-16/crew-list.webp" alt="The crew list on Tab."></a><figcaption>The crew list on Tab.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-16/sound-settings.webp"><img loading="lazy" src="../../assets/project/2026-11-16/sound-settings.webp" alt="Sound settings with a slider for each kind of sound."></a><figcaption>Sound settings with a slider for each kind of sound.</figcaption></figure>
+</div>
+        </div>
+        <p style="margin-top:32px"><a class="btn btn-ghost" href="../log.html">← All weeks</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><span class="logo">👾</span>Troll<b>Byte</b></a>
+      <p>Made by students &amp; teachers at Specialisterne STU Denmark.</p>
+    </div>
+  </footer>
+  <script src="../../assets/js/main.js"></script>
+  <script src="../../assets/vendor/chartjs/chart.umd.js"></script>
+  <script src="../../assets/js/week-numbers.js"></script>
+</body>
+</html>

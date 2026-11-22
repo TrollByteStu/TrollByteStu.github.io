@@ -12,7 +12,7 @@ A **static website** for a **Specialisterne STU** game-development class: a cura
 - **The maintainer (Erik) knows HTML and CSS well but does not want build tooling or new languages.** Keep it that way.
 - **Dark theme by default** (near-black, like the old site). The light toggle is in `assets/js/main.js`.
 - All design lives in **`assets/css/style.css`**, with the colours as CSS variables at the top. Change them there once.
-- JavaScript: `assets/js/main.js` (theme toggle) on every page, and the vendored **reveal.js** in `assets/vendor/reveal/`, used only by the pitch slide pages. Nothing else.
+- JavaScript: `assets/js/main.js` (theme toggle) on every page, the vendored **reveal.js** in `assets/vendor/reveal/`, used only by the pitch slide pages, and the vendored **Chart.js** in `assets/vendor/chartjs/` with `assets/js/week-numbers.js`, used only by the weekly numbers chart (from the week of 2026 Nov 16). Nothing else.
 - `.nojekyll` is present so Pages serves the files exactly as they are.
 - Always write **"students and teachers"**, in that order, never "teachers and students". The projects get students jobs and internships, so they come first.
 - The stylesheet is linked as `style.css?v=<date>` on every page so browsers fetch the new version. When `style.css` changes, bump the date on every page.
@@ -36,6 +36,8 @@ A **static website** for a **Specialisterne STU** game-development class: a cura
 | `about.html` | About. Still placeholder text. |
 | `assets/css/style.css` | The whole design system. |
 | `assets/js/main.js` | Light/dark toggle only. |
+| `assets/js/week-numbers.js` | The weekly numbers (one line per week) and the chart on the week pages. |
+| `assets/vendor/chartjs/` | Chart.js 4.4.1 (MIT), used only by `week-numbers.js`. |
 | `assets/vendor/reveal/` | reveal.js for the slide pages. |
 | `assets/lessons/` | Lesson images and example PDFs (`Lessons/PitchPlan/`, about 90 MB; some are third-party industry documents, kept at Erik's decision). |
 | `assets/project/<week-start>/` | Screenshots for the work log (webp, max 1600 px wide). |
@@ -70,16 +72,19 @@ Only these students have said yes to their name in the weekly updates. Add a nam
 | Sebastian | 2026 Nov 1 | The antenna model (three levels) |
 | Tobias | 2026 Nov 1 | The bolt model, scrap metal |
 | Bjørn | 2026 Nov 1 | Bug hunting |
-| Mathias | 2026 Nov 4 | Mechanical parts and scrap metal models, with Tobias (posted on Discord by a teacher) |
+| Mathias | 2026 Nov 4 | Mechanical parts and scrap metal models, with Tobias (posted on Discord by a teacher); the 130 mm twin cannon "Gallowmere Thunderkettle Twin" |
+| Adrian | 2026 Nov 17 | Discord adri1670: the chandelier part and the industrial wall lamp; the 170 mm triple cannon "Hammerstead Rustjaw Mk II" |
 
-Not asked yet (keep anonymous until Erik says otherwise): the student who modelled the turret; Discord adri1670 (a new student on the 3D team?), who made the chandelier part and the industrial wall lamp and found the floating cacti (2026 Nov 9). Counted as a new student in the 2026 Nov 9 week; Erik checks.
+Not asked yet (keep anonymous until Erik says otherwise): the student who modelled the 75 mm turret (asked not to be named); Tao (the homing missile in C++; counted in the totals from the week of 2026 Nov 16; asked three times, no answer yet, so he stays "a student"). Emil is Discord data.33.
+
+The 350 mm Bellower model is credited to "the teachers", without a name, as asked.
 
 The audio team (several students) asked not to be named: write "the audio team", never names, and don't guess how many students made a sound.
 
-Mikkel is also credited for the welding torch model and Emil for online play and the menus (week of 2026 Oct 26).
+Mikkel is also credited for the welding torch model and Emil for online play and the menus (week of 2026 Oct 26); Mikkel for text chat and respawning, Emil for the speedometer, credits, network info, the crew list and sound settings (week of 2026 Nov 16).
 
 - Weekly update: first, in the game repo, move this week's entries from the personal logs `Docs/logs/Log_<Name>.md` into `Docs/log.md` (sorted by date, newest first) and empty the personal logs, keeping the files (since 2026-10-28; see `Docs/logs/README.md`). Then read the game repo's `Docs/log.md`, `Docs/decisions.md`, `Docs/roadmap.md` and Erik's `Content/Developers/epe/Docs/next-steps.md` (the Unreal project folder), plus whatever Erik sends (screenshots, ideas, vote results). Then:
-  1. add `project/log/<monday>.html` (copy the last week) and a card at the top of `project/log.html`; start it with "The week in numbers" (Students / Everything: bugs crushed, new features, changes, new assets, students this week, students in total), using the counts and counting rules in the game repo's `Docs/log.md` week summary;
+  1. add `project/log/<monday>.html` (copy the last week) and a card at the top of `project/log.html`; start it with "The week in numbers" (Students / Everything / Progress: bugs crushed, new features, changes, new assets, students this week, students in total; Progress = everything added up since the week of 2026 Oct 26, the students' share in brackets), using the counts and counting rules in the game repo's `Docs/log.md` week summary. Add the week as a new line at the bottom of `assets/js/week-numbers.js` (the chart under the table reads it; set the canvas `data-until` to the week's label so old pages keep their own chart);
   2. update the hub's "Latest week" panel and progress bar in `project.html`;
   3. update `project/status.html` (feature statuses, percentage = working + half of in progress, divided by the number of parts; "Next up"; "Last updated");
   4. add or update idea pages and their status pills; move cards between groups in `project/ideas.html`;
@@ -103,9 +108,12 @@ Edit, commit, `git push` to `origin/main`. GitHub Pages rebuilds and the site is
 - 2026-10-25: week of 2026 Oct 19 finished (tracks, engine, control panels, combined armour, houses, design sharing); new idea page `repairs.html`; tracks and workshop ideas moved to "Being built"; Repair counted as in progress on the status page.
 - 2026-11-01: week of 2026 Oct 26 (turrets on the tank, enemy tank, money, shops, quests, online play and menus); first "week in numbers" table (students and everything: bugs crushed, features, changes, assets, students); new idea pages `quests.html` and `money.html`; Repairs moved to "Being built"; status 65 %. Sebastian, Tobias and Bjørn may now be named.
 - 2026-11-15: week of 2026 Nov 9 (the commandant feels his tank, knows his crew and drives along the roads; crew roles and worn gear; ladders and ropes; health; flying scrap; students' pings, lamps and sounds); votes closed: tone 6 of 10, a mixed map (decisions, plan "How it feels" and "What changed"); status notes and "Next up" updated, still 74 %.
+- 2026-11-22: week of 2026 Nov 16 (people of the world: dying, spawners, cultures, State Trees, the parade; three named cannons; students' chat, respawn, speedometer, credits, multiplayer menus; 32 bugs, 21 found by students). New: a Progress column and a Chart.js chart of every week's numbers (`assets/js/week-numbers.js`); new idea page `people.html`; two votes opened (what dead people drop, tanks stuck on their belly); NPC engineers now in progress, status 76 %. Adrian may now be named.
 - 2026-10-18: typo pass on the lesson texts, duplicate light-theme block removed from `style.css`, README and this file brought up to date.
 
 ## To do / next
+
+- A **Lore** section in the weekly update, once the storytelling class delivers (Erik hopes from the week of 2026 Nov 23): their places, people and stories as they become canon.
 
 - Fill in the About page.
 - Some cards have no note yet (Blender, UV unwrap, Arcane painting).
