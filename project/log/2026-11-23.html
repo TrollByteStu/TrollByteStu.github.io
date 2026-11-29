@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zeppelins overhead, and towns that come alive (2026 Nov 23 – 2026 Nov 29) — TrollByte</title>
+  <meta name="description" content="Combat zeppelins that bomb tanks, burn and crash; townsfolk who sit down, sleep, go shopping and fill a tavern with music; a military annex on Highlevel Hill, furniture you place anywhere, and flags that turn in the wind. Joined players can build at last, and from students: a minigun that jams when it runs hot, doors and welding for everyone, Discord showing what you play, and the first faction from the storytelling class.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👾</text></svg>">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=2026-10-18">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="../../index.html"><span class="logo">👾</span>Troll<b>Byte</b></a>
+      <span class="spacer"></span>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../../index.html">Home</a>
+        <a href="../../lessons.html">Lessons</a>
+        <a href="../../pitchdeck.html">Pitchdeck</a>
+        <a href="../../project.html" aria-current="page">Cranky Engines</a>
+        <a href="../../about.html">About</a>
+      </nav>
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle light/dark theme" title="Toggle theme">◐</button>
+    </div>
+  </header>
+    <main>
+    <section class="wrap section" style="padding-top:36px">
+      <nav class="subnav" aria-label="Cranky Engines"><a href="../../project.html">Overview</a><a href="../../project/plan.html">The Plan</a><a href="../../project/status.html">Where we are</a><a href="../../project/log.html" aria-current="page">Work log</a><a href="../../project/ideas.html">Idea journal</a><a href="../../project/decisions.html">Decisions</a></nav>
+      <div class="article" style="max-width:820px">
+        <div class="crumbs"><a href="../../project.html">Cranky Engines</a> · <a href="../log.html">Work log</a></div>
+        <h1>Zeppelins overhead, and towns that come alive</h1>
+        <div class="byline"><span>2026 Nov 23 – 2026 Nov 29</span></div>
+        <div class="article-body">
+          <p class="lede">Combat zeppelins that bomb tanks, burn and crash; townsfolk who sit down, sleep, go shopping and fill a tavern with music; a military annex on Highlevel Hill, furniture you place anywhere, and flags that turn in the wind. Joined players can build at last, and from students: a minigun that jams when it runs hot, doors and welding for everyone, Discord showing what you play, and the first faction from the storytelling class.</p>
+          <h2>The week in numbers</h2>
+<p><em>Students</em> is what students made or found; <em>everything</em> is all the work in the project, by students and teachers (and our AI tools). <em>Progress</em> is everything added up since we started counting (the week of 2026 Oct 26), with the students' share in brackets.</p>
+<div style="overflow-x:auto"><table class="features"><thead><tr><th></th><th>Students</th><th>Everything</th><th>Progress</th></tr></thead><tbody>
+<tr><td>Bugs crushed</td><td>14 (found or fixed by Mikkel, Emil, Bastian and Bjørn)</td><td>31</td><td>119 (48)</td></tr>
+<tr><td>New features</td><td>4</td><td>32</td><td>152 (22)</td></tr>
+<tr><td>Changes</td><td>2</td><td>7</td><td>50 (9)</td></tr>
+<tr><td>New assets</td><td>18: a missile, a minigun and 16 sounds from the audio team</td><td>139</td><td>251 (44)</td></tr>
+<tr><td>Students who helped this week</td><td colspan="2">6, plus the audio team</td><td></td></tr>
+<tr><td>Students who have helped, in total</td><td colspan="2">11, plus the audio team</td><td>from 6 in the week of Oct 26</td></tr>
+</tbody></table></div>
+<p style="margin-top:12px">Students this week: Mikkel, Emil, Bastian, Bjørn, Adrian and a student from the storytelling class, plus the audio team.</p>
+<div style="position:relative;height:280px;margin:18px 0 6px"><canvas id="week-chart" data-until="2026 Nov 23" aria-label="Bar chart: bugs crushed, new features, changes and new assets per week since 2026 Oct 26, with the number of students who helped each week"></canvas></div>
+<p class="muted" style="font-size:.9em">Every week we have counted so far. Bars: everything; the dashed line: how many students helped. Hover a bar to see the students' part. This week's tall bar for assets is mostly furniture, building pieces and animations for the towns.</p>
+          <h2>What we made</h2>
+<h3>In the sky</h3>
+<ul>
+<li><strong>Zeppelins:</strong> a 60 m airship to fill the empty sky, with four spinning propellers and a colour per side. It flies, banks and moors, and everyone sees the same zeppelin.</li>
+<li><strong>Zeppelins that fight:</strong> a combat zeppelin goes for a target: it passes over your tank and drops bombs (the bombs themselves are a student's job), or circles an enemy zeppelin. When the target is gone it flies home and moors. A zeppelin spawner sets them up, and ambushes can call them in.</li>
+<li><strong>Zeppelins that burn:</strong> hit the gas bag and it takes double damage and catches fire. The crew puts out one fire at a time while the others grow; at 0 health it goes nose down and explodes on the ground. Gun mounts and bomb ports are ready on the hull.</li>
+<li>We also found out that today's turrets can't aim high enough to reach one. Anti-aircraft guns, anyone?</li>
+</ul>
+<h3>Towns that come alive</h3>
+<ul>
+<li><strong>People use the furniture:</strong> townsfolk sit down on chairs and benches, lie down in beds to sleep, cough or chat, and walk on. Furniture can belong to a house: only people with the house key use it, unless it is a public place.</li>
+<li><strong>Going shopping:</strong> people pop into a shop, browse the shelves (low, middle and high) and buy from the clerk behind the counter. Three shops, poor, medium and rich, each with its own sign and goods, now stand in Newbie Town and on Highlevel Hill.</li>
+<li><strong>A tavern:</strong> four floors and a cellar: a saloon with a bar and a small stage, a beer hall, rooms for rent. A pianist, a guitar player and a dancer each take their own spot and play all day, the barman serves at the bar, and the guests buy a drink and sit down. People can have a job now.</li>
+<li><strong>NPCs find their way into buildings:</strong> the navigation now covers the terrain, buildings and stairs, and updates when a tank drives by, so people can walk into houses and up to Highlevel Hill.</li>
+<li><strong>Guards march in a line</strong> along their route, one behind the other, and Donnie Doofus salutes the flag on his way down Main Street.</li>
+</ul>
+<h3>Building</h3>
+<ul>
+<li><strong>Joined players can build:</strong> until now only the host could. Your build requests go to the host, who places the piece, and everyone sees it.</li>
+<li><strong>Furniture anywhere:</strong> furniture goes where you aim, not on the 3 m grid: on floors, on tables, on walls and under ceilings, with 18 greybox pieces to start (tables, chairs, beds, bunks, shelves, a stove, lamps that light up…) and 8 more for officers: blackboard, lectern, armchair, sofa, map table, filing cabinet, banner and rifle rack.</li>
+<li><strong>A military annex on Highlevel Hill:</strong> a U-shaped headquarters with a parade courtyard, three barracks, a mooring tower for zeppelins and a pompous compound wall with a gate and guardhouse. The buildings were planned by script as rough designs and furnished the same way (32 bunk beds in each barracks); the small mistakes are left for students to finish.</li>
+<li><strong>New pieces:</strong> diagonal floors, walls and railings for cut corners, outside steps, a 9 × 9 m mount for the biggest gun in the game, and a golden lion and eagle for buildings that need to brag.</li>
+<li><strong>Buildings sit on the ground:</strong> a building can flatten the terrain under itself, or be left alone on a cliff shelf.</li>
+</ul>
+<h3>Weapons and the tank</h3>
+<ul>
+<li><strong>Soot:</strong> every shell leaves a black mark where it hits.</li>
+<li><strong>Two missiles</strong> for the student building the homing missile: the BoomboomFab BigBob HM-4 (model by Adrian) and the Hunter HG-2 (by the teachers).</li>
+<li><strong>A speed bonus</strong> when a player drives the tank by hand, so you are faster than the commandant on autopilot.</li>
+<li><strong>The welding torch</strong> is now held in your hands and works on the left mouse button, like everything else on the hotbar.</li>
+</ul>
+<h3>Sound, wind and music</h3>
+<ul>
+<li><strong>Wind:</strong> one wind for everyone. Flags turn and flutter with it, the desert gets louder in the gusts, and explosions push a gust of their own. A flag kit with poles, banners, bunting, a pennant and a windsock.</li>
+<li><strong>Music that follows you:</strong> desert music in the desert, and the main theme kicks in when an enemy tank or zeppelin comes for you. Five versions of the main theme play in the menu and in fights.</li>
+</ul>
+<h3>Stats</h3>
+<ul>
+<li><strong>S.T.A.T.S.:</strong> Strength, Toughness, Agility, Tenacity and Senses, for players and people alike, from your class, your side, your culture and yourself. Skills add two stats on top of their own level. Toughness gives health. To be tried in play, then put to a student vote.</li>
+</ul>
+<h3>Made by students</h3>
+<ul>
+<li><strong>The minigun (Emil, with Claude):</strong> a 30 mm minigun turret with a seat that turns with the gun, gears that mesh, and a jam when it runs hot (fixed by itself after two seconds, with a click). It sounds like the audio team's new machine gun.</li>
+<li><strong>Discord shows what you play (Emil, with Claude):</strong> driving, manning a turret, building, trading, climbing, and whether you are in a crew, which is shown as one party.</li>
+<li><strong>Doors and welding for everyone (Mikkel, with Claude):</strong> doors open for all players, and a joined player's welder now repairs what everyone can see. The welder also tells the quests when a piece is fully repaired.</li>
+<li><strong>The audio team:</strong> the machine gun (shot, shell, jam, jam fixed), two tank horns, the sound of being caught in the tracks, and new grass footsteps.</li>
+<li><strong>The first faction:</strong> a student from the storytelling class wrote <em>Pormilus Fabrica</em>: short, secretive traders who build walking chairs and mech suits to stand taller, with trade caravans guarded by fast one-man “Riders”.</li>
+<li><strong>A missile model</strong> by Adrian.</li>
+<li><strong>Bug hunting:</strong> Bastian, Bjørn and Mikkel, in multiplayer too.</li>
+</ul>
+          <h2>Bugs crushed</h2>
+<ul>
+<li>Doors only opened for the player who pressed E. Fixed by Mikkel.</li>
+<li>A joined player's welding torch repaired nothing anyone could see. Fixed by Mikkel.</li>
+<li>Fall far under the map, come back, and the tank was gone or in the wrong place. Found by Bastian.</li>
+<li>Doors went through players, and the armoured door trapped you at its hinges. Found by Bjørn.</li>
+<li>Hundreds of errors in an old armour test level: we were done with it, so it is gone. Found by Bjørn.</li>
+<li>Standing near an enemy tank let you use its storage and money; paying moved the tank's money into your backpack; shell impacts were as loud everywhere; each computer made its own Discord party. Found and fixed by Emil.</li>
+<li>Found in Monday's multiplayer test with Mikkel: joined players could not build; standing on a damaged piece made the host vanish or dropped the client under the map; a wall the host built was invisible to joined players.</li>
+<li>The weekly build did not compile, then crashed when the open world loaded, then had no holes in the armour: three things that only go wrong in a packaged game.</li>
+<li>Only the host could see a turret's control panel.</li>
+<li>The golden lion and eagle could not be removed; a barber pole that blocked people's paths; tanks that left a hole in the people's map; guards who all walked to the same spot; people who put their feet on the table or jumped onto chairs; a hanging lamp you bumped your head on; a tank that shook and drove one way with the brass officer aboard.</li>
+<li><strong>Still open:</strong> Bjørn's “Box” report (we still need a few words); the homing missile's model fix needs to reach the student; loot on a piece that is shot off hangs in the air; getting thrown under the map in the first place; a launch when you crouch under a tank; build mode needs a way to hover; and the multiplayer fixes above need a test with you.</li>
+</ul>
+          <h2>What we found</h2>
+<ul>
+<li><strong>Test the packaged game every week.</strong> This week's three worst bugs never showed in the editor: the build glues code files together differently, a mesh must be marked readable to cut holes in it, and sound settings were thrown away by the clean-up while the game still used them.</li>
+<li><strong>From a picture to a piece in minutes.</strong> We tried a new way to make placeholder art: a concept picture, turned into a 3D model by an AI tool, cleaned up in Blender, into Unreal. The golden eagle took 6.5 minutes from picture to build piece. Real models still come from the 3D team; this fills the gaps while we test.</li>
+<li><strong>Things that move every frame confuse the people's map.</strong> The barber pole's turning stripes made the map around the barber shop rebuild all the time, so nobody could find a way there.</li>
+<li><strong>Look for the push you didn't mean, again.</strong> The brass officer's wall plate pushed against his own tank every frame, so it shook and pulled to one side.</li>
+</ul>
+          <h2>Decisions</h2>
+<ul>
+<li>S.T.A.T.S. for now: Strength, Toughness, Agility, Tenacity, Senses; health is 100 plus 10 for every point of Toughness. To be tried in play, then voted on.</li>
+<li>Everyone can build in multiplayer; the host places the pieces.</li>
+<li>The welding torch works from your hands, on the left mouse button.</li>
+<li>The old armour tests are done: “we picked one”.</li>
+<li>Names follow Type_Group_Piece (<code>BP_MilitaryCompound_Wall</code>), with the standard Unreal prefixes.</li>
+</ul>
+          <h2>Votes</h2>
+<ul>
+<li>Still open until about 2026 Dec 6: <strong>equipment on dead people</strong> (everything, only what is worth something, or a chance by quality) and <strong>can a tank get stuck on its belly?</strong></li>
+</ul>
+          <h2>For students</h2>
+<ul>
+<li>Storytelling: the eleven commissions from last week are still open, and Pormilus Fabrica has a list of questions to cook on.</li>
+<li>Code: quest hooks for destroying enemies, crushing plants, taking the controls, and building and removing; tutorial hint zones, a town crier, the commandant's driving lines, a “Stopping…” message, and removing the sample's logo.</li>
+<li>3D: ammo for 75, 130, 170 and 350 mm, a generic ingot, a mounted spotlight and a bullhorn. Maybe an anti-aircraft gun?</li>
+<li>Testing: build as a joined player, sit in the tavern, and tell us what breaks.</li>
+</ul>
+          <h2>New ideas</h2>
+<ul>
+<li><a href="../ideas/zeppelins.html">Zeppelins</a> (new): airships that moor, fight, burn and crash. · <a href="../ideas/people.html">People of the world</a> (people sit, sleep, shop and have jobs)</li>
+</ul>
+          <h2>Also this week</h2>
+<ul>
+<li>A small steampunk monowheel: one big tyre with the engine and a seat inside, for one rider, fast and nimble, with its own engine sound. It breaks small cacti in its way. It turned up somewhere in the world; we're not saying where.</li>
+</ul>
+          <h2>Pictures</h2><div class="shots">
+<figure><a href="../../assets/project/2026-11-23/zeppelins.webp"><img loading="lazy" src="../../assets/project/2026-11-23/zeppelins.webp" alt="A combat zeppelin burning after hits on its gas bag."></a><figcaption>A combat zeppelin burning after hits on its gas bag.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-23/zeppelin-bomber.webp"><img loading="lazy" src="../../assets/project/2026-11-23/zeppelin-bomber.webp" alt="Two zeppelins over a crew member: air combat is coming."></a><figcaption>Two zeppelins over a crew member: air combat is coming.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-23/tavern.webp"><img loading="lazy" src="../../assets/project/2026-11-23/tavern.webp" alt="The tavern: a saloon with a stage, a beer hall, rooms for rent and a cellar."></a><figcaption>The tavern: a saloon with a stage, a beer hall, rooms for rent and a cellar.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-23/shopping.webp"><img loading="lazy" src="../../assets/project/2026-11-23/shopping.webp" alt="People go shopping: browsing the shelves and buying from a clerk."></a><figcaption>People go shopping: browsing the shelves and buying from a clerk.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-23/npc-furniture.webp"><img loading="lazy" src="../../assets/project/2026-11-23/npc-furniture.webp" alt="Furniture people use: chairs, benches and beds."></a><figcaption>Furniture people use: chairs, benches and beds.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-23/furniture.webp"><img loading="lazy" src="../../assets/project/2026-11-23/furniture.webp" alt="Furniture you place anywhere, not on the 3 m grid."></a><figcaption>Furniture you place anywhere, not on the 3 m grid.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-23/military-annex.webp"><img loading="lazy" src="../../assets/project/2026-11-23/military-annex.webp" alt="The military annex on Highlevel Hill."></a><figcaption>The military annex on Highlevel Hill.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-23/minigun.webp"><img loading="lazy" src="../../assets/project/2026-11-23/minigun.webp" alt="Emil's 30 mm minigun on the tank."></a><figcaption>Emil's 30 mm minigun on the tank.</figcaption></figure>
+<figure><a href="../../assets/project/2026-11-23/discord-presence.webp"><img loading="lazy" src="../../assets/project/2026-11-23/discord-presence.webp" alt="Discord shows what you are doing in the game (by Emil)."></a><figcaption>Discord shows what you are doing in the game (by Emil).</figcaption></figure>
+</div>
+        </div>
+        <p style="margin-top:32px"><a class="btn btn-ghost" href="../log.html">← All weeks</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><span class="logo">👾</span>Troll<b>Byte</b></a>
+      <p>Made by students &amp; teachers at Specialisterne STU Denmark.</p>
+    </div>
+  </footer>
+  <script src="../../assets/js/main.js"></script>
+  <script src="../../assets/vendor/chartjs/chart.umd.js"></script>
+  <script src="../../assets/js/week-numbers.js"></script>
+</body>
+</html>

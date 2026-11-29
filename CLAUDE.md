@@ -73,7 +73,7 @@ Only these students have said yes to their name in the weekly updates. Add a nam
 | Tobias | 2026 Nov 1 | The bolt model, scrap metal |
 | Bjørn | 2026 Nov 1 | Bug hunting |
 | Mathias | 2026 Nov 4 | Mechanical parts and scrap metal models, with Tobias (posted on Discord by a teacher); the 130 mm twin cannon "Gallowmere Thunderkettle Twin" |
-| Adrian | 2026 Nov 17 | Discord adri1670: the chandelier part and the industrial wall lamp; the 170 mm triple cannon "Hammerstead Rustjaw Mk II" |
+| Adrian | 2026 Nov 17 | Discord adri1670: the chandelier part and the industrial wall lamp; the 170 mm triple cannon "Hammerstead Rustjaw Mk II"; the BoomboomFab BigBob HM-4 missile model (week of 2026 Nov 23) |
 
 Not asked yet (keep anonymous until Erik says otherwise): the student who modelled the 75 mm turret (asked not to be named); Tao (the homing missile in C++; counted in the totals from the week of 2026 Nov 16; asked three times, no answer yet, so he stays "a student"). Emil is Discord data.33.
 
@@ -81,7 +81,9 @@ The 350 mm Bellower model is credited to "the teachers", without a name, as aske
 
 The audio team (several students) asked not to be named: write "the audio team", never names, and don't guess how many students made a sound.
 
-Mikkel is also credited for the welding torch model and Emil for online play and the menus (week of 2026 Oct 26); Mikkel for text chat and respawning, Emil for the speedometer, credits, network info, the crew list and sound settings (week of 2026 Nov 16).
+Mikkel is also credited for the welding torch model and Emil for online play and the menus (week of 2026 Oct 26); Mikkel for text chat and respawning, Emil for the speedometer, credits, network info, the crew list and sound settings (week of 2026 Nov 16); Mikkel for doors and the welding torch for joined players and the Repaired quest hook, Emil for the 30 mm minigun (seat, gears, jamming) and Discord presence (week of 2026 Nov 23).
+
+The storytelling class: a student (Discord danelaw69, not asked yet, so "a student from the storytelling class") wrote the first faction, Pormilus Fabrica (week of 2026 Nov 23).
 
 - Weekly update: first, in the game repo, move this week's entries from the personal logs `Docs/logs/Log_<Name>.md` into `Docs/log.md` (sorted by date, newest first) and empty the personal logs, keeping the files (since 2026-10-28; see `Docs/logs/README.md`). Then read the game repo's `Docs/log.md`, `Docs/decisions.md`, `Docs/roadmap.md` and Erik's `Content/Developers/epe/Docs/next-steps.md` (the Unreal project folder), plus whatever Erik sends (screenshots, ideas, vote results). Then:
   1. add `project/log/<monday>.html` (copy the last week) and a card at the top of `project/log.html`; start it with "The week in numbers" (Students / Everything / Progress: bugs crushed, new features, changes, new assets, students this week, students in total; Progress = everything added up since the week of 2026 Oct 26, the students' share in brackets), using the counts and counting rules in the game repo's `Docs/log.md` week summary. Add the week as a new line at the bottom of `assets/js/week-numbers.js` (the chart under the table reads it; set the canvas `data-until` to the week's label so old pages keep their own chart);
@@ -109,6 +111,7 @@ Edit, commit, `git push` to `origin/main`. GitHub Pages rebuilds and the site is
 - 2026-11-01: week of 2026 Oct 26 (turrets on the tank, enemy tank, money, shops, quests, online play and menus); first "week in numbers" table (students and everything: bugs crushed, features, changes, assets, students); new idea pages `quests.html` and `money.html`; Repairs moved to "Being built"; status 65 %. Sebastian, Tobias and Bjørn may now be named.
 - 2026-11-15: week of 2026 Nov 9 (the commandant feels his tank, knows his crew and drives along the roads; crew roles and worn gear; ladders and ropes; health; flying scrap; students' pings, lamps and sounds); votes closed: tone 6 of 10, a mixed map (decisions, plan "How it feels" and "What changed"); status notes and "Next up" updated, still 74 %.
 - 2026-11-22: week of 2026 Nov 16 (people of the world: dying, spawners, cultures, State Trees, the parade; three named cannons; students' chat, respawn, speedometer, credits, multiplayer menus; 32 bugs, 21 found by students). New: a Progress column and a Chart.js chart of every week's numbers (`assets/js/week-numbers.js`); new idea page `people.html`; two votes opened (what dead people drop, tanks stuck on their belly); NPC engineers now in progress, status 76 %. Adrian may now be named.
+- 2026-11-29: week of 2026 Nov 23 (zeppelins; townsfolk who sit, sleep, shop and have jobs, the tavern; the military annex; furniture anywhere; joined players can build; wind and music; S.T.A.T.S.; students' minigun, Discord presence, doors and welding online, the first faction). New idea page `zeppelins.html`; five decisions (the 2026 Oct 15 "host builds" marked replaced); status notes and "Next up" updated, still 76 %. The monowheel is in the week page only under "Also this week" near the bottom, with no picture, on Erik's wish (not a headliner, no spoilers).
 - 2026-10-18: typo pass on the lesson texts, duplicate light-theme block removed from `style.css`, README and this file brought up to date.
 
 ## To do / next
