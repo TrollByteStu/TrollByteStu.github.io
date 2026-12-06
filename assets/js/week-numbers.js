@@ -6,7 +6,8 @@ window.CRANKY_WEEKS = [
   { week: "2026 Nov 2",  bugs: { s: 1,  e: 21 }, features: { s: 3,  e: 30 }, changes: { s: 1, e: 9 },  assets: { s: 11, e: 29 }, students: 5, studentsTotal: 8 },
   { week: "2026 Nov 9",  bugs: { s: 3,  e: 23 }, features: { s: 1,  e: 29 }, changes: { s: 1, e: 12 }, assets: { s: 4,  e: 19 }, students: 4, studentsTotal: 9 },
   { week: "2026 Nov 16", bugs: { s: 21, e: 32 }, features: { s: 10, e: 37 }, changes: { s: 5, e: 11 }, assets: { s: 4,  e: 30 }, students: 6, studentsTotal: 10 },
-  { week: "2026 Nov 23", bugs: { s: 14, e: 31 }, features: { s: 4,  e: 32 }, changes: { s: 2, e: 7 },  assets: { s: 18, e: 139 }, students: 6, studentsTotal: 11 }
+  { week: "2026 Nov 23", bugs: { s: 14, e: 31 }, features: { s: 4,  e: 32 }, changes: { s: 2, e: 7 },  assets: { s: 18, e: 139 }, students: 6, studentsTotal: 11 },
+  { week: "2026 Nov 30", bugs: { s: 8,  e: 26 }, features: { s: 5,  e: 34 }, changes: { s: 2, e: 9 },  assets: { s: 2,  e: 37 },  students: 4, studentsTotal: 11 }
 ];
 
 (function () {
