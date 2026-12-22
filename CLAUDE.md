@@ -29,13 +29,14 @@ A **static website** for a **Specialisterne STU** game-development class: a cura
 | `pitchdeck/<alias>.html` | One page per pitch. Each LLM pitch also has `<alias>-slides.html`, a reveal.js deck. |
 | `project.html` | Cranky Engines hub: "New here?" steps, milestone bar, latest week. |
 | `project/plan.html` | The Plan: the whole game as it stands now ("As of <date>", with a "What changed" list at the bottom). |
+| `project/canon.html` | Canon: the story bible. Stories, world, map, places, factions, cultures, people (cards), makers, and what Erik still has to decide. |
 | `project/status.html` | Where we are: milestones, progress bars, feature table, "Next up". |
 | `project/log.html` + `project/log/<week-start>.html` | Work log, one page per week (Mon–Sun), newest first. File name is the ISO date of the Monday (`2026-10-12.html`). |
 | `project/ideas.html` + `project/ideas/<slug>.html` | Idea journal, one page per idea with a status and a dated history. |
 | `project/decisions.html` | Decisions and student votes, newest first. |
 | `about.html` | About. Still placeholder text. |
 | `assets/css/style.css` | The whole design system. |
-| `assets/js/main.js` | Light/dark toggle only. |
+| `assets/js/main.js` | Light/dark toggle, and the "Show all spoilers" button on the Canon page. |
 | `assets/js/week-numbers.js` | The weekly numbers (one line per week) and the chart on the week pages. |
 | `assets/vendor/chartjs/` | Chart.js 4.4.1 (MIT), used only by `week-numbers.js`. |
 | `assets/vendor/reveal/` | reveal.js for the slide pages. |
@@ -96,6 +97,15 @@ The storytelling class: a student (Discord danelaw69, not asked yet, so "a stude
 - Outstanding tasks live on Discord, not here. The site shows milestones and a short "Next up" list.
 - Cancelled ideas and replaced decisions stay, marked as such.
 
+## Canon page
+
+- Collect, don't invent. Every entry has a status pill: Settled (Canon post on Discord, a vote or a decision), Chosen (the Plan, or Erik picked it), In the game (draft names and texts), Idea.
+- When a story is accepted, a vote closes or Erik decides something: change the entry, its pill and the "As of" date, and remove the question from "To decide".
+- Anything players should find out by playing goes in `<details class="spoiler"><summary>Show spoiler</summary><div>…</div></details>`, closed. Erik is fine with spoilers being readable in the source.
+- A person's picture: replace `<div class="portrait">Picture to come</div>` with `<img class="portrait" src="../assets/project/canon/<name>.webp" alt="…">` (3:4 portrait). Keep big originals out of the repo. The mayor's picture (`mayor-full.webp`, 2026-12-22) is the style reference for the other portraits.
+- Empty Wants and Hides fields stay visible as "Not written yet", so storytellers can see what is missing.
+- Naming rules for students apply; a storytelling student is "a student from the storytelling class".
+
 ## Deploy
 
 Edit, commit, `git push` to `origin/main`. GitHub Pages rebuilds and the site is live in a minute or two. Hard-refresh (Ctrl/Cmd+F5) to beat the browser cache.
@@ -115,6 +125,7 @@ Edit, commit, `git push` to `origin/main`. GitHub Pages rebuilds and the site is
 - 2026-12-06: week of 2026 Nov 30 (people who talk: voices, memories, trading, street chats; soldiers who fight, Fort Free Forall, aiming; jobs and markers; Highlevel Hill three times faster; keys; students' town crier, quest hooks and turret sounds). New idea page `village-gossip.html`; `money.html` renamed "one money, many names"; two votes closed (dead people drop what is worth something, 3 of 5; a tank may get stuck with a way out, 4 of 6) and four decisions; NPC civilians now Working, status 79 %; plan "How AI is used" and "What changed" updated. Pictures from Erik's #prototyping posts.
 - 2026-12-13: week of 2026 Dec 7 (the scrap mine: modular rock pieces, a lift, a pickaxe and nodes that grow back, a big wrench; Uncle Bob's farm with farmhouse, barn and mine; bandages, shop talk, the monowheel running people down; students' stats screen and Monday's bug hunt). Pictures are Claude's editor captures (Erik was away). Steampunk vote shown as almost decided (4 to 0, closing 2026 Dec 14): close it next week. D-36 (players place their own points) added to decisions.
 - 2026-12-20: week of 2026 Dec 14 (people with needs, homes and beds, life off screen, moods, gossip and memory clean-up; events in stages, the Event Maker, the war panic and the kidnapped daughter, the storyteller; Newbie Town's plaza, City Hall and inn, the scrapyard; the loot trike, FatLady, the mechanical core, ingots, the steam horn; Unreal 5.9; students' shells, scrap piles, power coin, bomb bays and Bastian's Monday bugs). The personal logs were merged into the game repo's `Docs/log.md` first (week 51). Steampunk vote closed (aesthetics, 4 to 0): decisions, plan ("How it feels", "How AI is used", "What changed"). New idea page `events.html`; village gossip moved to "Being built". NPC quest giver now Working, status 82 %. Pictures from the project's own screenshots.
+- 2026-12-22: Canon page added (`project/canon.html`) and linked from every Cranky Engines page; `style.css?v=` raised on all pages. Erik's wish: an easy overview of the stories, what will happen and who is involved.
 - 2026-10-18: typo pass on the lesson texts, duplicate light-theme block removed from `style.css`, README and this file brought up to date.
 
 ## To do / next

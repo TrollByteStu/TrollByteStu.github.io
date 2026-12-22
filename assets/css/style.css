@@ -300,3 +300,41 @@ a:hover { text-decoration: underline; }
   .nav-links a { padding: 6px 9px; font-size: .9rem; }
   .section { padding-block: 40px; }
 }
+
+/* ---- Canon page: spoilers, person cards, map ---- */
+.article-body h2[id], .entry[id], .person[id], .article-body li[id] { scroll-margin-top: 80px; }
+details.spoiler { border: 1px dashed var(--border); border-radius: var(--radius-sm); background: var(--surface); margin: 0 0 10px; }
+details.spoiler summary { cursor: pointer; padding: 8px 14px; font-weight: 600; font-size: .92rem; color: var(--text-soft); }
+details.spoiler summary:hover { color: var(--text); }
+details.spoiler > div { padding: 4px 16px 6px; }
+.person { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 20px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; margin: 0 0 18px; }
+.person h3 { margin: 0 0 4px; font-size: 1.15rem; }
+.person p { margin: 0 0 10px; }
+.person .when { color: var(--text-soft); font-size: .88rem; margin-bottom: 8px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.person details.spoiler { background: var(--surface-2); }
+.person dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 14px; margin: 0 0 10px; }
+.person dt { font-weight: 700; }
+.person dd { margin: 0; }
+.person .missing { color: var(--text-soft); font-style: italic; }
+.person .portrait { width: 100%; margin: 0; aspect-ratio: 3 / 4; border-radius: var(--radius-sm); }
+div.portrait { display: grid; place-items: center; text-align: center; padding: 8px; border: 1px dashed var(--border); background: var(--surface-2); color: var(--text-soft); font-size: .85rem; }
+img.portrait { display: block; object-fit: cover; }
+.canon-map { width: 100%; height: auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.canon-map text { fill: var(--text); font-size: 20px; font-family: var(--font); }
+.canon-map .big { font-size: 26px; font-weight: 700; }
+.canon-map .road { fill: none; stroke: var(--text-soft); stroke-width: 7; stroke-dasharray: 18 9; }
+.canon-map .scale { fill: none; stroke: var(--text-soft); stroke-width: 3; }
+.canon-map .town { fill: var(--byte); }
+.canon-map .spot { fill: var(--amber); }
+.canon-map .danger { fill: var(--red); }
+@media (max-width: 640px) {
+  .features.stack, .features.stack tbody, .features.stack tr, .features.stack td { display: block; width: auto; }
+  .features.stack tr:has(th) { display: none; }
+  .features.stack tr { padding: 10px 0; border-bottom: 1px solid var(--border); }
+  .features.stack td { border: 0; padding: 2px 0; }
+  .person { grid-template-columns: 1fr; }
+  .person .portrait { width: 130px; }
+  .article-body h2[id], .entry[id], .person[id], .article-body li[id] { scroll-margin-top: 145px; }
+  .canon-map text { font-size: 28px; }
+  .canon-map .big { font-size: 32px; }
+}
