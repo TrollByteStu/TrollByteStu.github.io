@@ -103,6 +103,7 @@ The storytelling class: a student (Discord danelaw69, not asked yet, so "a stude
 - When a story is accepted, a vote closes or Erik decides something: change the entry, its pill and the "As of" date, and remove the question from "To decide".
 - Anything players should find out by playing goes in `<details class="spoiler"><summary>Show spoiler</summary><div>…</div></details>`, closed. Erik is fine with spoilers being readable in the source.
 - A person's picture: replace `<div class="portrait">Picture to come</div>` with `<img class="portrait" src="../assets/project/canon/<name>.webp" alt="…">` (3:4 portrait). Keep big originals out of the repo. The mayor's picture (`mayor-full.webp`, 2026-12-22) is the style reference for the other portraits.
+- The sheet on each card (between the `<!-- sheet -->` marks) is written by a script in the game repo from the game's own data: never edit it by hand. `python Tools/CanonSheets/make_sheets.py`, see its `README.md`. A new card needs the two marks and an entry in `people.json`.
 - Empty Wants and Hides fields stay visible as "Not written yet", so storytellers can see what is missing.
 - Naming rules for students apply; a storytelling student is "a student from the storytelling class".
 
